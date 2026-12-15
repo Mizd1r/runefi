@@ -1,0 +1,13 @@
+node_modules/
+dist/
+target/
+docs/.vitepress/cache/
+docs/.vitepress/dist/
+.env
+.env.*
+*.pem
+*.key
+*keypair*.json
+id.json
+/secrets/
+.DS_Store

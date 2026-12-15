@@ -1,0 +1,119 @@
+/* Runefi brand on top of the VitePress default theme (GitBook-like layout). */
+:root {
+  --rf-ember: #EC3E0E;
+  --rf-deep: #CF1E08;
+  --rf-dark: #5A0A00;
+  --rf-light: #F17530;
+  --rf-cream: #FFECD6;
+  --rf-warm: #FFF3EA;
+
+  --vp-font-family-base: 'Inter Tight', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --vp-font-family-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --vp-c-brand-1: #D2360B;
+  --vp-c-brand-2: #EC3E0E;
+  --vp-c-brand-3: #EC3E0E;
+  --vp-c-brand-soft: rgba(236, 62, 14, 0.12);
+
+  --vp-c-bg: #ffffff;
+  --vp-c-bg-alt: #FFF8F2;
+  --vp-c-bg-soft: #FFF3EA;
+  --vp-c-bg-elv: #ffffff;
+  --vp-c-divider: #F1E2D6;
+  --vp-c-gutter: #F6E9DE;
+  --vp-c-border: #EAD7C8;
+  --vp-c-text-1: #1A0E09;
+  --vp-c-text-2: #5B4A40;
+  --vp-c-text-3: #93817A;
+
+  --vp-c-tip-1: var(--vp-c-brand-1);
+  --vp-c-tip-2: var(--vp-c-brand-2);
+  --vp-c-tip-3: var(--vp-c-brand-3);
+  --vp-c-tip-soft: var(--vp-c-brand-soft);
+  --vp-c-note-1: #7A3A1C;
+  --vp-c-note-soft: #FBEFE4;
+  --vp-c-success-1: #B8460E;
+  --vp-c-success-2: #CF5A1C;
+  --vp-c-success-3: #E06B28;
+  --vp-c-success-soft: rgba(241, 117, 48, 0.12);
+
+  --vp-code-color: #B22F08;
+  --vp-code-bg: #FFF1E6;
+  --vp-code-block-bg: #160B07;
+  --vp-code-block-color: #FFECD6;
+  --vp-code-copy-code-hover-bg: #241410;
+
+  --vp-sidebar-width: 280px;
+  --vp-layout-max-width: 1440px;
+  --vp-home-hero-name-color: transparent;
+}
+
+.dark {
+  --vp-c-brand-1: #F17530;
+  --vp-c-brand-2: #EC3E0E;
+  --vp-c-brand-3: #EC3E0E;
+  --vp-c-brand-soft: rgba(236, 62, 14, 0.18);
+  --vp-c-bg: #000000;
+  --vp-c-bg-alt: #0B0604;
+  --vp-c-bg-soft: #140B07;
+  --vp-c-bg-elv: #120906;
+  --vp-c-divider: #2A1810;
+  --vp-c-gutter: #1A0F0A;
+  --vp-c-border: #3A2418;
+  --vp-c-text-1: #FFF3EA;
+  --vp-c-text-2: rgba(255, 236, 214, 0.72);
+  --vp-c-text-3: rgba(255, 236, 214, 0.45);
+  --vp-c-note-1: #FFECD6;
+  --vp-c-note-soft: #1A0F0A;
+  --vp-code-color: #F17530;
+  --vp-code-bg: #1E0F09;
+  --vp-code-block-bg: #0E0705;
+}
+
+/* GitBook feel: calm sidebar, clear active item */
+.VPSidebar { border-right: 1px solid var(--vp-c-divider); }
+.VPSidebarItem.level-0 > .item > .text { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--vp-c-text-3); }
+.VPSidebarItem.level-1 .link { border-radius: 8px; padding: 0 10px; margin-left: -10px; }
+.VPSidebarItem.level-1.is-active > .item .link { background: var(--vp-c-brand-soft); }
+.VPSidebarItem.is-active > .item .link > .text { color: var(--vp-c-brand-1); font-weight: 600; }
+.VPNavBar .title { font-weight: 700; letter-spacing: -.02em; font-size: 18px; }
+.VPNavBarTitle .logo { height: 26px; }
+
+.vp-doc h1 { font-size: 38px; letter-spacing: -.03em; font-weight: 700; line-height: 1.15; }
+.vp-doc h2 { letter-spacing: -.02em; border-top: none; padding-top: 12px; }
+.vp-doc h3 { letter-spacing: -.01em; }
+.vp-doc a { text-decoration-color: rgba(236, 62, 14, .35); text-underline-offset: 3px; }
+.vp-doc table { display: table; width: 100%; }
+.vp-doc th { background: var(--vp-c-bg-soft); }
+.vp-doc img { border-radius: 14px; }
+.vp-doc .custom-block { border-radius: 12px; }
+
+/* Hero banner on the first page */
+.rf-hero {
+  position: relative; overflow: hidden; border-radius: 18px; margin: 8px 0 28px;
+  background: #000 url('/img/curtain.jpg') right center / cover no-repeat;
+  color: var(--rf-warm); padding: 40px 36px; min-height: 230px;
+}
+.rf-hero::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,0,.92) 0%, rgba(0,0,0,.65) 45%, rgba(0,0,0,0) 85%); }
+.rf-hero > * { position: relative; }
+.rf-hero .rf-eyebrow { font-family: var(--vp-font-family-mono); font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--rf-light); }
+.rf-hero h2 { border: 0; margin: 10px 0 8px; padding: 0; font-size: 34px; line-height: 1.1; letter-spacing: -.03em; color: var(--rf-warm); }
+.rf-hero p { margin: 0; max-width: 520px; color: rgba(255,236,214,.8); }
+.rf-hero .rf-actions { display: flex; gap: 10px; margin-top: 20px; flex-wrap: wrap; }
+.vp-doc .rf-hero a.rf-btn { text-decoration: none; display: inline-block; padding: 9px 16px; border-radius: 999px; font-weight: 600; font-size: 14px; }
+.vp-doc .rf-hero a.rf-btn.primary { background: var(--rf-ember); color: var(--rf-warm); }
+.vp-doc .rf-hero a.rf-btn.ghost { border: 1px solid rgba(255,236,214,.35); color: var(--rf-warm); }
+
+/* Card grid */
+.rf-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin: 20px 0; }
+.vp-doc a.rf-card { display: block; padding: 16px 18px; border: 1px solid var(--vp-c-divider); border-radius: 14px; text-decoration: none; color: var(--vp-c-text-1); background: var(--vp-c-bg); transition: border-color .2s, transform .2s; }
+.vp-doc a.rf-card:hover { border-color: var(--vp-c-brand-2); transform: translateY(-1px); }
+.rf-card b { display: block; font-size: 15px; margin-bottom: 4px; }
+.rf-card span { font-size: 13.5px; color: var(--vp-c-text-2); line-height: 1.45; display: block; }
+
+/* Step list */
+.rf-steps { counter-reset: s; list-style: none; padding-left: 0 !important; }
+.rf-steps > li { counter-increment: s; position: relative; padding-left: 44px; margin: 14px 0; }
+.rf-steps > li::before { content: counter(s); position: absolute; left: 0; top: 1px; width: 28px; height: 28px; border-radius: 8px; background: var(--rf-ember); color: var(--rf-warm); font-weight: 700; font-size: 14px; display: grid; place-items: center; }
+
+.rf-kv { font-family: var(--vp-font-family-mono); font-size: 13px; word-break: break-all; }
