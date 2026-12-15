@@ -19,6 +19,7 @@ export default defineConfig({
     ['meta', { property: 'og:site_name', content: 'Runefi Docs' }],
     ['meta', { property: 'og:image', content: `${SITE}/og.png` }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
+    ['meta', { name: 'twitter:site', content: '@getrunefi' }],
     ['meta', { name: 'twitter:image', content: `${SITE}/og.png` }],
     ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
     ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
@@ -80,7 +81,7 @@ export default defineConfig({
     outline: { level: [2, 3], label: 'On this page' },
     search: { provider: 'local' },
     socialLinks: [
-      { icon: 'x', link: 'https://x.com/runefiapp', ariaLabel: 'Runefi on X' },
+      { icon: 'x', link: 'https://x.com/getrunefi', ariaLabel: 'Runefi on X' },
       { icon: 'github', link: 'https://github.com/Mizd1r/runefi' },
     ],
     editLink: { pattern: 'https://github.com/Mizd1r/runefi/edit/main/docs/:path', text: 'Edit this page on GitHub' },
