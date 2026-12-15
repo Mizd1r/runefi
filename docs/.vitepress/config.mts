@@ -1,18 +1,54 @@
 import { defineConfig } from 'vitepress';
+import red from '@shikijs/themes/red';
+import fs from 'node:fs';
+import path from 'node:path';
 
 const SITE = 'https://docs.runefi.xyz';
+const DESCRIPTION = 'The loan that pays itself back in Bitcoin. Borrow USDC or SOL against Etchy runes; Etchy rewards repay the loan.';
+
+// shiki "red" without its green accents: strings/keys (#9df39f) and inserted/css classes (#41a83e) in warm light peach
+const warmRed = JSON.parse(
+  JSON.stringify(red).replace(/#9df39f/gi, '#F5C9A8').replace(/#41a83e/gi, '#F5C9A8'),
+);
+warmRed.name = 'runefi-red';
+
+// page description for og/twitter when frontmatter has none: first text paragraph of the page, plain text, up to ~200 chars
+function firstParagraph(file: string): string | null {
+  let src: string;
+  try { src = fs.readFileSync(file, 'utf8'); } catch { return null; }
+  src = src.replace(/^---[\s\S]*?\n---\n/, '').replace(/```[\s\S]*?```/g, '');
+  const para = src.split(/\n\s*\n/).map((p) => p.trim()).find((p) => p && !/^(#|<|:::|\||-|\*|>|!\[|\d+\.)/.test(p));
+  if (!para) return null;
+  let s = para.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1').replace(/[*_`]/g, '').replace(/\s+/g, ' ').trim();
+  if (s.length > 200) s = s.slice(0, 197).replace(/\s+\S*$/, '') + '...';
+  return s;
+}
 
 export default defineConfig({
   title: 'Runefi Docs',
-  description: 'The loan that pays itself back in Bitcoin. Borrow USDC or SOL against Etchy runes; Etchy rewards repay the loan.',
+  description: DESCRIPTION,
   lang: 'en-US',
   cleanUrls: true,
   lastUpdated: true,
   appearance: true,
   sitemap: { hostname: SITE },
   // warm code highlighting: brand has no cold colors
-  markdown: { theme: { light: 'red', dark: 'red' } },
+  markdown: { theme: { light: warmRed, dark: warmRed } },
+  // og/twitter title and description per page (page title + frontmatter description, else site description)
+  transformHead({ pageData, title, siteConfig }) {
+    const t = pageData.frontmatter.title ?? title;
+    const d = pageData.frontmatter.description || pageData.description || firstParagraph(path.join(siteConfig.srcDir, pageData.relativePath)) || DESCRIPTION;
+    const url = pageData.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '');
+    return [
+      ['meta', { property: 'og:title', content: t }],
+      ['meta', { property: 'og:description', content: d }],
+      ['meta', { property: 'og:url', content: `${SITE}/${url}` }],
+      ['meta', { name: 'twitter:title', content: t }],
+      ['meta', { name: 'twitter:description', content: d }],
+    ];
+  },
   head: [
+    ['link', { rel: 'icon', href: '/favicon.ico', sizes: '32x32' }],
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     ['meta', { name: 'theme-color', content: '#EC3E0E' }],
     ['meta', { property: 'og:type', content: 'website' }],
