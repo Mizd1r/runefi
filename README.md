@@ -5,6 +5,7 @@
 <p align="center">
   <a href="https://app.runefiapp.com"><img alt="App" src="https://img.shields.io/badge/app-app.runefiapp.com-EC3E0E?style=flat-square&labelColor=000000"></a>
   <a href="https://docs.runefiapp.com"><img alt="Docs" src="https://img.shields.io/badge/docs-docs.runefiapp.com-F17530?style=flat-square&labelColor=000000"></a>
+  <a href="https://x.com/runefiapp"><img alt="X: @runefiapp" src="https://img.shields.io/badge/X-%40runefiapp-000000?style=flat-square&logo=x&logoColor=white&labelColor=000000"></a>
   <a href="https://runefiapp.com"><img alt="Website" src="https://img.shields.io/badge/web-runefiapp.com-FFECD6?style=flat-square&labelColor=000000"></a>
   <img alt="Solana" src="https://img.shields.io/badge/chain-Solana-CF1E08?style=flat-square&labelColor=000000">
   <img alt="Collateral" src="https://img.shields.io/badge/collateral-Etchy%20runes-EC3E0E?style=flat-square&labelColor=000000">
@@ -20,6 +21,7 @@
 <p align="center">
   <a href="https://app.runefiapp.com">App</a> ·
   <a href="https://docs.runefiapp.com">Docs</a> ·
+  <a href="https://x.com/runefiapp">X</a> ·
   <a href="#how-self-repayment-works">How it works</a> ·
   <a href="#architecture">Architecture</a> ·
   <a href="#program-and-verified-build">Program</a> ·

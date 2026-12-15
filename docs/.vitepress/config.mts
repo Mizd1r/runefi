@@ -79,7 +79,10 @@ export default defineConfig({
     ],
     outline: { level: [2, 3], label: 'On this page' },
     search: { provider: 'local' },
-    socialLinks: [{ icon: 'github', link: 'https://github.com/Mizd1r/runefi' }],
+    socialLinks: [
+      { icon: 'x', link: 'https://x.com/runefiapp', ariaLabel: 'Runefi on X' },
+      { icon: 'github', link: 'https://github.com/Mizd1r/runefi' },
+    ],
     editLink: { pattern: 'https://github.com/Mizd1r/runefi/edit/main/docs/:path', text: 'Edit this page on GitHub' },
     docFooter: { prev: 'Previous', next: 'Next' },
     footer: { message: 'Runefi: the loan that pays itself back in Bitcoin.', copyright: '© 2026 Runefi' },
