@@ -34,6 +34,13 @@ export default defineConfig({
   sitemap: { hostname: SITE },
   // warm code highlighting: brand has no cold colors
   markdown: { theme: { light: warmRed, dark: warmRed } },
+  // meta name=description = the same per-page text as og:description (VitePress renders it from pageData.description)
+  transformPageData(pageData, { siteConfig }) {
+    if (!pageData.frontmatter.description && !pageData.description) {
+      const d = firstParagraph(path.join(siteConfig.srcDir, pageData.relativePath));
+      if (d) pageData.description = d;
+    }
+  },
   // og/twitter title and description per page (page title + frontmatter description, else site description)
   transformHead({ pageData, title, siteConfig }) {
     const t = pageData.frontmatter.title ?? title;
