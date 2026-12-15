@@ -1,0 +1,15 @@
+[workspace]
+resolver = "2"
+members = ["programs/runefi-registry"]
+
+# solana-verify выбирает образ сборки по этой версии (sBPFv3: --arch v3)
+[workspace.metadata.cli]
+solana = "4.3.0"
+
+[profile.release]
+overflow-checks = true
+lto = "fat"
+codegen-units = 1
+opt-level = "z"
+strip = true
+panic = "abort"
