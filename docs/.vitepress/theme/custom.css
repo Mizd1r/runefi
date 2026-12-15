@@ -85,7 +85,7 @@
 .vp-doc a { text-decoration-color: rgba(236, 62, 14, .35); text-underline-offset: 3px; }
 .vp-doc table { display: table; width: 100%; }
 .vp-doc th { background: var(--vp-c-bg-soft); }
-.vp-doc img { border-radius: 14px; }
+.vp-doc img { border-radius: 14px; height: auto; } /* width/height в разметке: место под картинку до загрузки (CLS) */
 .vp-doc .custom-block { border-radius: 12px; }
 
 /* Hero banner on the first page */

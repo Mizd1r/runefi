@@ -19,7 +19,7 @@ Every asset has three numbers:
 - **Warning**: the app shows a warning banner and the loan turns to *Warning*.
 - **Liquidation**: collateral starts being sold to repay the loan.
 
-![LTV zones](/img/ltv.png)
+<img src="/img/ltv.png" alt="LTV zones" width="1600" height="560" decoding="async">
 
 ## Current parameters
 

@@ -2,7 +2,7 @@
 
 This is the core idea of Runefi: **your runes keep earning while they are locked, and the earnings pay the loan.**
 
-![How self-repayment works](/img/how-it-works.png)
+<img src="/img/how-it-works.png" alt="How self-repayment works" width="1600" height="760" decoding="async">
 
 ## How Etchy rewards work
 
