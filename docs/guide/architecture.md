@@ -1,6 +1,6 @@
 # Architecture
 
-<img src="/img/architecture.png" alt="Runefi architecture" width="1600" height="900" decoding="async">
+<img src="/img/architecture.webp" alt="Runefi architecture" width="1600" height="900" decoding="async">
 
 ## Components
 

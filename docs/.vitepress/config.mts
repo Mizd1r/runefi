@@ -64,9 +64,10 @@ export default defineConfig({
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
     ['meta', { name: 'twitter:site', content: '@getrunefi' }],
     ['meta', { name: 'twitter:image', content: `${SITE}/og.png` }],
-    ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
-    ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
-    ['link', { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap' }],
+    // fonts self-hosted (same Inter Tight / JetBrains Mono latin variable files as Google Fonts) and preloaded:
+    // no late font swap that shifted the page (CLS)
+    ['link', { rel: 'preload', href: '/fonts/inter-tight-latin-var.woff2', as: 'font', type: 'font/woff2', crossorigin: '' }],
+    ['link', { rel: 'preload', href: '/fonts/jetbrains-mono-latin-var.woff2', as: 'font', type: 'font/woff2', crossorigin: '' }],
   ],
   themeConfig: {
     logo: { light: '/logo-light.svg', dark: '/logo-dark.svg', alt: 'Runefi' },

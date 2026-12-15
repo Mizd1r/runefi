@@ -1,4 +1,7 @@
 /* Runefi brand on top of the VitePress default theme (GitBook-like layout). */
+/* fonts: self-hosted latin variable files (preloaded in config.mts), same as Google Fonts served before */
+@font-face { font-family: 'Inter Tight'; font-style: normal; font-weight: 100 900; font-display: swap; src: url('/fonts/inter-tight-latin-var.woff2') format('woff2'); }
+@font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 100 800; font-display: swap; src: url('/fonts/jetbrains-mono-latin-var.woff2') format('woff2'); }
 :root {
   --rf-ember: #EC3E0E;
   --rf-deep: #CF1E08;
