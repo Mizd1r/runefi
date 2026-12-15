@@ -119,3 +119,10 @@
 .vp-doc code, .vp-doc pre { font-variant-ligatures: none; }
 
 .rf-kv { font-family: var(--vp-font-family-mono); font-size: 13px; word-break: break-all; }
+
+/* X проекта всегда в хедере (правило владельца): VitePress прячет соцссылки до 1280px, показываем X на любой ширине */
+.VPNavBarSocialLinks { display: flex !important; }
+@media (max-width: 1279px) {
+  .VPNavBarSocialLinks .VPSocialLink:not([href*="x.com"]) { display: none; }
+  .VPNavBarSocialLinks { margin-right: 0 !important; }
+}
