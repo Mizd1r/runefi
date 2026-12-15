@@ -5,7 +5,7 @@ import type {
 
 export * from './types.js';
 
-export const DEFAULT_BASE_URL = 'https://api.runefiapp.com';
+export const DEFAULT_BASE_URL = 'https://api.runefi.xyz';
 
 /** Error thrown for any non-2xx response. `code` is stable, `message` is user-facing English. */
 export class RunefiError extends Error {
@@ -21,7 +21,7 @@ export class RunefiError extends Error {
 }
 
 export interface RunefiClientOptions {
-  /** API origin, default https://api.runefiapp.com */
+  /** API origin, default https://api.runefi.xyz */
   baseUrl?: string;
   /** user token from `signIn` / `verify`; can be set later with `setToken` */
   token?: string;

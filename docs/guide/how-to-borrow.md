@@ -5,7 +5,7 @@ You need a Solana wallet (Phantom, Solflare or Backpack), some runes or an accep
 <ol class="rf-steps">
 <li>
 
-**Connect your wallet.** Open [app.runefiapp.com](https://app.runefiapp.com) and connect. The app asks you to sign a short login message. Signing a message costs nothing and cannot move funds.
+**Connect your wallet.** Open [app.runefi.xyz](https://app.runefi.xyz) and connect. The app asks you to sign a short login message. Signing a message costs nothing and cannot move funds.
 
 </li>
 <li>

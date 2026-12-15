@@ -9,8 +9,8 @@ Include what you found, how to reproduce it, and the impact you expect. We will 
 ## Scope
 
 - The Runefi program in [`program/`](program/)
-- The public API at `api.runefiapp.com`
-- The web app at `app.runefiapp.com`
+- The public API at `api.runefi.xyz`
+- The web app at `app.runefi.xyz`
 - The SDK in [`sdk/`](sdk/)
 
 ## Never

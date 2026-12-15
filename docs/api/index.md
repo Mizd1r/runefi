@@ -4,7 +4,7 @@ Everything the Runefi app does goes through a public HTTP API. You can use it to
 
 | | |
 |---|---|
-| Base URL | `https://api.runefiapp.com` |
+| Base URL | `https://api.runefi.xyz` |
 | Format | JSON in, JSON out. Send `content-type: application/json` on POST. |
 | Auth | `Authorization: Bearer <token>` from [wallet sign-in](/api/endpoints#auth). Public endpoints need no auth. |
 | Language | Error messages are user-facing English and can be shown as-is. |

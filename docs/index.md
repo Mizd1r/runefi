@@ -48,7 +48,7 @@ Runefi gives you a second option: borrow against the runes instead.
 
 | | |
 |---|---|
-| App | [app.runefiapp.com](https://app.runefiapp.com) |
-| Website | [runefiapp.com](https://runefiapp.com) |
+| App | [app.runefi.xyz](https://app.runefi.xyz) |
+| Website | [runefi.xyz](https://runefi.xyz) |
 | Source code | [github.com/Mizd1r/runefi](https://github.com/Mizd1r/runefi) |
-| API | [api.runefiapp.com](/api/) |
+| API | [api.runefi.xyz](/api/) |

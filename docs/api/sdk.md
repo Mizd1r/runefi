@@ -14,7 +14,7 @@ cd runefi/sdk && npm install && npm run build
 ```ts
 import { RunefiClient, bpsToPct } from '@runefi/sdk';
 
-const runefi = new RunefiClient(); // https://api.runefiapp.com
+const runefi = new RunefiClient(); // https://api.runefi.xyz
 
 const { assets } = await runefi.assets();
 for (const a of assets) {

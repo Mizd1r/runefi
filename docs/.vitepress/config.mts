@@ -1,6 +1,6 @@
 import { defineConfig } from 'vitepress';
 
-const SITE = 'https://docs.runefiapp.com';
+const SITE = 'https://docs.runefi.xyz';
 
 export default defineConfig({
   title: 'Runefi Docs',
@@ -30,8 +30,8 @@ export default defineConfig({
     nav: [
       { text: 'Guide', link: '/', activeMatch: '^/(?!api)' },
       { text: 'API', link: '/api/', activeMatch: '^/api' },
-      { text: 'App', link: 'https://app.runefiapp.com' },
-      { text: 'Website', link: 'https://runefiapp.com' },
+      { text: 'App', link: 'https://app.runefi.xyz' },
+      { text: 'Website', link: 'https://runefi.xyz' },
     ],
     sidebar: [
       {

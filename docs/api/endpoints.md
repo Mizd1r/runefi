@@ -1,6 +1,6 @@
 # Endpoints
 
-Base URL: `https://api.runefiapp.com`. Conventions (amounts, errors, transactions) are on the [API overview](/api/).
+Base URL: `https://api.runefi.xyz`. Conventions (amounts, errors, transactions) are on the [API overview](/api/).
 
 ## Public
 

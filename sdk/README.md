@@ -1,11 +1,11 @@
 # @runefi/sdk
 
-Typed TypeScript client for the [Runefi](https://runefiapp.com) API. Zero runtime dependencies, works in browsers and Node 18+.
+Typed TypeScript client for the [Runefi](https://runefi.xyz) API. Zero runtime dependencies, works in browsers and Node 18+.
 
 ```ts
 import { RunefiClient } from '@runefi/sdk';
 
-const runefi = new RunefiClient();               // https://api.runefiapp.com
+const runefi = new RunefiClient();               // https://api.runefi.xyz
 
 const { assets } = await runefi.assets();         // accepted collateral, limits, rates
 const stats = await runefi.stats();               // total issued, repaid by rewards, active loans
@@ -16,7 +16,7 @@ const { loan, depositTx } = await runefi.openLoan({ mint, collateralAmount: 6000
 ```
 
 Full flow with a browser wallet: [`examples/borrow.ts`](examples/borrow.ts).
-Endpoint reference: [docs.runefiapp.com/api](https://docs.runefiapp.com/api/).
+Endpoint reference: [docs.runefi.xyz/api](https://docs.runefi.xyz/api/).
 
 ## Build
 

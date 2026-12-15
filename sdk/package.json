@@ -14,7 +14,7 @@
     "typecheck": "tsc -p . --noEmit"
   },
   "keywords": ["solana", "runes", "etchy", "lending", "defi", "runefi"],
-  "homepage": "https://docs.runefiapp.com/api/sdk",
+  "homepage": "https://docs.runefi.xyz/api/sdk",
   "repository": { "type": "git", "url": "https://github.com/Mizd1r/runefi.git", "directory": "sdk" },
   "license": "MIT",
   "author": "Mizd1r",

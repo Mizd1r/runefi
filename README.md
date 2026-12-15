@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://app.runefiapp.com"><img alt="App" src="https://img.shields.io/badge/app-app.runefiapp.com-EC3E0E?style=flat-square&labelColor=000000"></a>
-  <a href="https://docs.runefiapp.com"><img alt="Docs" src="https://img.shields.io/badge/docs-docs.runefiapp.com-F17530?style=flat-square&labelColor=000000"></a>
+  <a href="https://app.runefi.xyz"><img alt="App" src="https://img.shields.io/badge/app-app.runefi.xyz-EC3E0E?style=flat-square&labelColor=000000"></a>
+  <a href="https://docs.runefi.xyz"><img alt="Docs" src="https://img.shields.io/badge/docs-docs.runefi.xyz-F17530?style=flat-square&labelColor=000000"></a>
   <a href="https://x.com/runefiapp"><img alt="X: @runefiapp" src="https://img.shields.io/badge/X-%40runefiapp-000000?style=flat-square&logo=x&logoColor=white&labelColor=000000"></a>
-  <a href="https://runefiapp.com"><img alt="Website" src="https://img.shields.io/badge/web-runefiapp.com-FFECD6?style=flat-square&labelColor=000000"></a>
+  <a href="https://runefi.xyz"><img alt="Website" src="https://img.shields.io/badge/web-runefi.xyz-FFECD6?style=flat-square&labelColor=000000"></a>
   <img alt="Solana" src="https://img.shields.io/badge/chain-Solana-CF1E08?style=flat-square&labelColor=000000">
   <img alt="Collateral" src="https://img.shields.io/badge/collateral-Etchy%20runes-EC3E0E?style=flat-square&labelColor=000000">
   <a href="sdk/"><img alt="SDK" src="https://img.shields.io/badge/sdk-TypeScript-F17530?style=flat-square&labelColor=000000"></a>
@@ -19,13 +19,13 @@
 </p>
 
 <p align="center">
-  <a href="https://app.runefiapp.com">App</a> ·
-  <a href="https://docs.runefiapp.com">Docs</a> ·
+  <a href="https://app.runefi.xyz">App</a> ·
+  <a href="https://docs.runefi.xyz">Docs</a> ·
   <a href="https://x.com/runefiapp">X</a> ·
   <a href="#how-self-repayment-works">How it works</a> ·
   <a href="#architecture">Architecture</a> ·
   <a href="#program-and-verified-build">Program</a> ·
-  <a href="https://docs.runefiapp.com/api/">API</a> ·
+  <a href="https://docs.runefi.xyz/api/">API</a> ·
   <a href="sdk/">SDK</a> ·
   <a href="SECURITY.md">Security</a>
 </p>
@@ -66,7 +66,7 @@ Runefi is a lending app on Solana for holders of [Etchy](https://etchy.fun) rune
 | JUP | Top token | 40% | 55% | 65% | |
 | BONK, WIF | Top token | 35% | 50% | 60% | |
 
-Live parameters are shown in the app for each asset. Details: [Collateral and LTV](https://docs.runefiapp.com/guide/collateral-and-ltv), [Liquidation](https://docs.runefiapp.com/guide/liquidation).
+Live parameters are shown in the app for each asset. Details: [Collateral and LTV](https://docs.runefi.xyz/guide/collateral-and-ltv), [Liquidation](https://docs.runefi.xyz/guide/liquidation).
 
 ## $RUNEFI tiers
 
@@ -77,7 +77,7 @@ Live parameters are shown in the app for each asset. Details: [Collateral and LT
 | Opening fee | 1% | 0.5% | none |
 | Max per loan | $100 | $500 | $2,500 |
 
-A share of protocol revenue buys back and burns $RUNEFI. Details: [Tiers](https://docs.runefiapp.com/guide/tiers).
+A share of protocol revenue buys back and burns $RUNEFI. Details: [Tiers](https://docs.runefi.xyz/guide/tiers).
 
 ## Architecture
 
@@ -92,7 +92,7 @@ A share of protocol revenue buys back and burns $RUNEFI. Details: [Tiers](https:
 | Lending pool | USDC and SOL liquidity. Pays network fees for loan wallets, so they never hold SOL. |
 | Runefi program | Public on-chain registry of loans and their events. |
 
-More: [ARCHITECTURE.md](ARCHITECTURE.md) and [docs.runefiapp.com/guide/architecture](https://docs.runefiapp.com/guide/architecture).
+More: [ARCHITECTURE.md](ARCHITECTURE.md) and [docs.runefi.xyz/guide/architecture](https://docs.runefi.xyz/guide/architecture).
 
 ## Program and verified build
 
@@ -112,7 +112,7 @@ The **Runefi registry** program keeps a public record of every loan: loan wallet
 .
 ├── program/        Solana program: public loan registry (Rust, Pinocchio)
 ├── sdk/            @runefi/sdk, typed TypeScript client for the public API
-├── docs/           docs.runefiapp.com source (VitePress)
+├── docs/           docs.runefi.xyz source (VitePress)
 ├── ARCHITECTURE.md how loans, wallets, rewards and liquidations work
 └── SECURITY.md     how to report a vulnerability
 ```
@@ -122,14 +122,14 @@ The **Runefi registry** program keeps a public record of every loan: loan wallet
 ```ts
 import { RunefiClient } from '@runefi/sdk';
 
-const runefi = new RunefiClient();               // https://api.runefiapp.com
+const runefi = new RunefiClient();               // https://api.runefi.xyz
 const { assets } = await runefi.assets();         // accepted collateral
 await runefi.signIn(wallet);                      // message signature, no funds move
 const quote = await runefi.quote({ mint, collateralAmount: 60000, currency: 'USDC' });
 console.log(quote.receive.ui, 'USDC at', quote.aprBps / 100, '% APR');
 ```
 
-Reference: [docs.runefiapp.com/api](https://docs.runefiapp.com/api/).
+Reference: [docs.runefi.xyz/api](https://docs.runefi.xyz/api/).
 
 ## Build
 
@@ -144,10 +144,10 @@ cd sdk && npm install && npm run build
 
 ## Links
 
-- App: [app.runefiapp.com](https://app.runefiapp.com)
-- Docs: [docs.runefiapp.com](https://docs.runefiapp.com)
-- Website: [runefiapp.com](https://runefiapp.com)
-- Risks in plain words: [docs.runefiapp.com/risks](https://docs.runefiapp.com/risks)
+- App: [app.runefi.xyz](https://app.runefi.xyz)
+- Docs: [docs.runefi.xyz](https://docs.runefi.xyz)
+- Website: [runefi.xyz](https://runefi.xyz)
+- Risks in plain words: [docs.runefi.xyz/risks](https://docs.runefi.xyz/risks)
 
 ## License
 
