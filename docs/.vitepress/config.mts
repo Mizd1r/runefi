@@ -10,6 +10,8 @@ export default defineConfig({
   lastUpdated: true,
   appearance: true,
   sitemap: { hostname: SITE },
+  // warm code highlighting: brand has no cold colors
+  markdown: { theme: { light: 'red', dark: 'red' } },
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
     ['meta', { name: 'theme-color', content: '#EC3E0E' }],
