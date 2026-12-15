@@ -6,9 +6,9 @@ The **Runefi registry** is a Solana program that keeps a public record of every 
 
 | | Address |
 |---|---|
-| Program (mainnet) | <span class="rf-kv">published at mainnet deployment</span> |
-| Program (devnet) | <span class="rf-kv">RuneQKH5ABvdfMzhrhCdHP2APKTmCk7pysEBF5toLtA</span> |
-| Registry account (devnet) | <span class="rf-kv">Fs7355DdaeVcYW1NaX7eZYBMpA8ke9MLMn4CLViJPVCK</span> |
+| Program (mainnet and devnet) | <span class="rf-kv">RuneQKH5ABvdfMzhrhCdHP2APKTmCk7pysEBF5toLtA</span> |
+| Registry account | <span class="rf-kv">Fs7355DdaeVcYW1NaX7eZYBMpA8ke9MLMn4CLViJPVCK</span> |
+| Verified build | [verify.osec.io/status/RuneQKH5…](https://verify.osec.io/status/RuneQKH5ABvdfMzhrhCdHP2APKTmCk7pysEBF5toLtA) (hash `fb38b9a4…c1aba2`) |
 | Source | [github.com/Mizd1r/runefi/tree/main/program](https://github.com/Mizd1r/runefi/tree/main/program) |
 
 ## What it records
@@ -44,7 +44,7 @@ cargo install solana-verify
 
 # check the on-chain program against the repository
 solana-verify verify-from-repo \
-  --program-id <PROGRAM_ID> \
+  --program-id RuneQKH5ABvdfMzhrhCdHP2APKTmCk7pysEBF5toLtA \
   https://github.com/Mizd1r/runefi \
   --mount-path program \
   --library-name runefi_registry \
@@ -57,7 +57,7 @@ Or build it yourself and compare hashes:
 cd program
 solana-verify build --arch v3
 solana-verify get-executable-hash target/deploy/runefi_registry.so
-solana-verify get-program-hash -u mainnet-beta <PROGRAM_ID>
+solana-verify get-program-hash -u mainnet-beta RuneQKH5ABvdfMzhrhCdHP2APKTmCk7pysEBF5toLtA
 ```
 
 The program is written with [pinocchio](https://github.com/anza-xyz/pinocchio) (about 20 KB, sBPFv3). Every event also carries a `proof`: the signature of the real transfer or swap transaction behind it, and is emitted to the transaction logs (`Program data:` lines with the `RFEV` tag).

@@ -98,9 +98,11 @@ The **Runefi registry** program keeps a public record of every loan: loan wallet
 
 | | |
 |---|---|
-| Program ID (mainnet) | published at mainnet deployment |
-| Source | `program/` (published with the deployment) |
-| Verify | `solana-verify verify-from-repo --program-id <PROGRAM_ID> https://github.com/Mizd1r/runefi --mount-path program --library-name runefi_registry` |
+| Program ID (mainnet) | [`RuneQKH5ABvdfMzhrhCdHP2APKTmCk7pysEBF5toLtA`](https://solscan.io/account/RuneQKH5ABvdfMzhrhCdHP2APKTmCk7pysEBF5toLtA) |
+| Registry account | `Fs7355DdaeVcYW1NaX7eZYBMpA8ke9MLMn4CLViJPVCK` |
+| Source | [`program/`](program) |
+| Verified build | [OtterSec: verified](https://verify.osec.io/status/RuneQKH5ABvdfMzhrhCdHP2APKTmCk7pysEBF5toLtA), hash `fb38b9a4966db864def7fe9febc09bee7021be2733c648618905c70110c1aba2` |
+| Verify yourself | `solana-verify verify-from-repo --program-id RuneQKH5ABvdfMzhrhCdHP2APKTmCk7pysEBF5toLtA https://github.com/Mizd1r/runefi --mount-path program --library-name runefi_registry --arch v3` |
 
 ## Repository layout
 
