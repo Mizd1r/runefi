@@ -115,7 +115,8 @@
 .rf-card span { font-size: 13.5px; color: var(--vp-c-text-2); line-height: 1.45; display: block; }
 
 /* Step list */
-.rf-steps { counter-reset: s; list-style: none; padding-left: 0 !important; }
+/* .vp-doc ol (decimal) специфичнее .rf-steps: без .vp-doc рядом с бейджем стояла вторая цифра "1." */
+.vp-doc ol.rf-steps, .rf-steps { counter-reset: s; list-style: none; padding-left: 0 !important; }
 .rf-steps > li { counter-increment: s; position: relative; padding-left: 44px; margin: 14px 0; }
 .rf-steps > li::before { content: counter(s); position: absolute; left: 0; top: 1px; width: 28px; height: 28px; border-radius: 8px; background: var(--rf-ember); color: var(--rf-warm); font-weight: 700; font-size: 14px; display: grid; place-items: center; }
 
