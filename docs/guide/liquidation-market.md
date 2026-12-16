@@ -45,7 +45,7 @@ Contract address and where to buy $RUNEFI: [$RUNEFI tiers](/guide/tiers#runefi-c
 
 1. Open [Liquidations](https://app.runefi.xyz/liquidations) and connect your wallet.
 2. Press **Buy** on a live lot. The lot is reserved for you while you sign (about 30 seconds).
-3. Approve the transaction in your wallet. You send USDC or SOL to the loan wallet, and the runes come to your wallet in the same transaction. Network fees are paid by Runefi.
+3. Approve the transaction in your wallet. You send USDC or SOL to the loan wallet, and the runes come to your wallet in the same transaction. Network fees are paid by Runefi. If your wallet has never held this rune, the wallet also creates its token account (about 0.002 SOL, refundable when you close it).
 4. Done: the lot moves to **Recent lots** with your wallet and the transaction link.
 
 If another holder is already signing for a lot, the button shows it. If they do not finish, the lot opens again in about a minute.
