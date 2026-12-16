@@ -98,6 +98,7 @@ export default defineConfig({
           { text: 'runeUSD', link: '/guide/runeusd' },
           { text: 'Memecoin Loans', link: '/guide/memecoins' },
           { text: 'Rune Listings', link: '/guide/rune-listings' },
+          { text: 'BTC to holders', link: '/guide/btc-to-holders' },
         ],
       },
       {
