@@ -12,7 +12,7 @@
 | **Keystore** | Loan wallet keys, encrypted with AES-256-GCM. Each key has its own derived encryption key; the master key lives separately from the database. |
 | **Lending pool** | USDC and SOL that fund loans. Receives repayments and pays network fees for loan wallet transactions, so loan wallets never need SOL. |
 | **Jupiter** | Prices, sale quotes with real depth, swaps of rewards and liquidation sales. |
-| **Etchy** | Pays hourly WBTC rewards to rune holders, including loan wallets. |
+| **Etchy** | Pays WBTC rewards to rune holders after each fee round, including loan wallets. |
 | **Runefi program** | Public on-chain registry of loans and their events. See [Program and verify](/guide/program). |
 
 ## Why a wallet per loan, not a program vault

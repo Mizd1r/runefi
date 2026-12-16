@@ -19,8 +19,8 @@ No. Repay any part at any time.
 ### Does my loan wallet really get Etchy rewards?
 Yes, for runes in the **To holders** mode. A loan wallet is a regular Solana wallet, and Etchy pays it like any other holder with at least $20 of the rune. Each reward and repayment is visible in the loan history with its transactions.
 
-### Why was there no reward this hour?
-Etchy runs a round when enough fees have accumulated for that rune, usually about once an hour. Quiet runes pay less often. Very small rewards are also collected and swapped together.
+### Why has no reward arrived yet?
+Etchy runs a round once $200 of new fees has come in for that rune, every one to three hours for an active rune and less often for a quiet one. It pays a wallet once it is owed at least 100 sats, so a smaller loan collects over a few rounds before its first payout. Runefi then swaps rewards together once they reach about $0.25. The loan form shows when to expect the first reward repayment.
 
 ### What if rewards pay more than I owe?
 The loan closes, your collateral is returned, and the extra goes back to you.

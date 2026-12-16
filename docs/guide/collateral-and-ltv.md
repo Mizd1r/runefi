@@ -4,7 +4,8 @@
 
 | Type | Examples | Self-repaying |
 |---|---|---|
-| Etchy runes (To holders mode) | ETCHY, OPCAT and other listed runes | Yes, with Etchy rewards in WBTC |
+| Etchy runes (To holders mode) | OPCAT and other listed runes | Yes, with Etchy rewards in WBTC |
+| $ETCHY | ETCHY | No, regular loan |
 | Top Solana tokens | SOL, JUP, BONK, WIF | No, regular loan |
 
 Only assets on the whitelist are accepted. A rune is listed when it has enough real liquidity to be sold safely if needed. Runes in your wallet that are not listed show as **Not accepted yet**.
@@ -47,4 +48,4 @@ This protects you and the pool from a single spike or a thin pool. A big positio
 
 ## Why your LTV usually goes down
 
-Interest raises the debt a little every second. For self-repaying runes the rewards lower it every hour. When rewards are bigger than interest, your LTV falls over time even if the price stays flat.
+Interest raises the debt a little every second. For self-repaying runes the rewards lower it with every reward repayment. When rewards are bigger than interest, your LTV falls over time even if the price stays flat.
