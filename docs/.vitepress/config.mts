@@ -96,6 +96,7 @@ export default defineConfig({
           { text: '$RUNEFI tiers', link: '/guide/tiers' },
           { text: 'Credit history', link: '/guide/credit-history' },
           { text: 'runeUSD', link: '/guide/runeusd' },
+          { text: 'Memecoin Loans', link: '/guide/memecoins' },
           { text: 'Rune Listings', link: '/guide/rune-listings' },
         ],
       },

@@ -10,6 +10,8 @@
 
 Only assets on the whitelist are accepted. A rune is listed when it has enough real liquidity to be sold safely if needed. Runes in your wallet that are not listed show as **Not accepted yet**.
 
+Graduated pump.fun coins are accepted automatically when they pass liquidity and safety checks, with a 15% LTV. See [Memecoin Loans](/guide/memecoins).
+
 ## What LTV means
 
 **LTV (loan to value)** is your debt divided by the value of your collateral. A $200 loan against $1,000 of runes has an LTV of 20%.
