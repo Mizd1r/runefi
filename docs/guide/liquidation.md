@@ -13,7 +13,8 @@ Before that, the loan passes the **warning** level: the app shows a red banner o
 ## How it works
 
 <ol class="rf-steps">
-<li><b>Sell a small part.</b> The bot sells a slice of the collateral (for runes about $250 at a time) and only if the price impact stays small.</li>
+<li><b>Offer a small part to holders.</b> A slice of the collateral (for runes about $250 at a time) is first listed as a lot at 5% below the market, and for 3 minutes only $RUNEFI holders can buy it. See <a href="/guide/liquidation-market">Liquidation Market</a>.</li>
+<li><b>Or sell it on the market.</b> If no holder buys the lot, the slice is sold on the market, and only if the price impact stays small.</li>
 <li><b>Pause.</b> It waits about a minute before the next part, so the market can recover.</li>
 <li><b>Repay.</b> Proceeds repay the debt. If the loan is healthy again, selling stops.</li>
 <li><b>Return the rest.</b> When the debt is covered, all remaining collateral goes back to your wallet.</li>
