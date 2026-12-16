@@ -97,6 +97,7 @@ export default defineConfig({
           { text: 'Credit history', link: '/guide/credit-history' },
           { text: 'runeUSD', link: '/guide/runeusd' },
           { text: 'Rune Listings', link: '/guide/rune-listings' },
+          { text: 'BTC to holders', link: '/guide/btc-to-holders' },
         ],
       },
       {
