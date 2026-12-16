@@ -13,9 +13,24 @@ Your tier is set by the dollar value of the $RUNEFI in the wallet you borrow wit
 
 The table shows the current values. The live table is always in the app, and the rate and fee of a loan are fixed into the loan when it opens.
 
+## $RUNEFI contract address
+
+<div class="rf-ca">
+
+```text
+DsS9kavAZrHmsNNEJWSZ65kBBJSbrRXWZMjBVBAzpump
+```
+
+</div>
+
+This is the only $RUNEFI. Check the full address before you buy: copies with the same name and logo can exist.
+
 ## Buying $RUNEFI
 
-You can buy $RUNEFI with SOL right in the app. The new tier applies **immediately** after the purchase, so you can buy and then open a loan at the better rate in one session.
+- **In the app.** Buy with SOL on the [Tier page](https://app.runefi.xyz/tier) after you connect your wallet.
+- **On Jupiter.** [Buy $RUNEFI on Jupiter](https://jup.ag/swap/SOL-DsS9kavAZrHmsNNEJWSZ65kBBJSbrRXWZMjBVBAzpump) (SOL to $RUNEFI, the link already has the address above).
+
+The new tier applies **immediately** after the purchase, so you can buy and then open a loan at the better rate in one session.
 
 ## Buyback and burn
 

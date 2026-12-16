@@ -41,6 +41,7 @@ Runefi gives you a second option: borrow against the runes instead.
   <a class="rf-card" href="/guide/collateral-and-ltv"><b>Collateral and LTV</b><span>What you can borrow against and how much.</span></a>
   <a class="rf-card" href="/guide/liquidation"><b>Liquidation</b><span>What happens if the price falls.</span></a>
   <a class="rf-card" href="/guide/tiers"><b>$RUNEFI tiers</b><span>Lower rates and bigger loans for holders.</span></a>
+  <a class="rf-card" href="/guide/rune-listings"><b>Rune Listings</b><span>Created a rune on Etchy? Apply to make it collateral.</span></a>
   <a class="rf-card" href="/risks"><b>Risks in plain words</b><span>Read this before your first loan.</span></a>
 </div>
 
@@ -52,3 +53,6 @@ Runefi gives you a second option: borrow against the runes instead.
 | Website | [runefi.xyz](https://runefi.xyz) |
 | Source code | [github.com/Mizd1r/runefi](https://github.com/Mizd1r/runefi) |
 | API | [api.runefi.xyz](/api/) |
+| $RUNEFI contract address | `DsS9kavAZrHmsNNEJWSZ65kBBJSbrRXWZMjBVBAzpump` |
+| Buy $RUNEFI | [on Jupiter](https://jup.ag/swap/SOL-DsS9kavAZrHmsNNEJWSZ65kBBJSbrRXWZMjBVBAzpump) or in the app, see [$RUNEFI tiers](/guide/tiers#buying-runefi) |
+| List your rune | [Rune Listings](/guide/rune-listings) |

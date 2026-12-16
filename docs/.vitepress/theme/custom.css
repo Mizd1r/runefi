@@ -130,3 +130,7 @@
   .VPNavBarSocialLinks .VPSocialLink:not([href*="x.com"]) { display: none; }
   .VPNavBarSocialLinks { margin-right: 0 !important; }
 }
+
+/* CA $RUNEFI: длинный адрес без пробелов переносится, а не уезжает за край на 390 */
+.vp-doc p code, .vp-doc td code, .vp-doc li code { overflow-wrap: anywhere; }
+.rf-ca div[class*='language-'] pre code { white-space: pre-wrap; word-break: break-all; }

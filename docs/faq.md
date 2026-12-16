@@ -36,6 +36,9 @@ Runes are volatile and their markets are often thin. A low LTV leaves a large bu
 ### My rune shows "Not accepted yet". Why?
 Only listed runes with enough real liquidity can be used as collateral. More runes are added over time.
 
+### How do I get a rune listed?
+Apply on the Listings page of the app. The fee is $250 in $RUNEFI, burned from your wallet, and the team reviews the rune within a few days. See [Rune Listings](/guide/rune-listings).
+
 ### How do I lower the risk of an open loan?
 Repay part of it. The liquidation price moves down right away.
 
@@ -54,6 +57,9 @@ No. Everyone can borrow on the Free tier. Holding $RUNEFI gives you a lower rate
 
 ### When does a new tier apply?
 Right away. Buy in the app and the new tier is applied to your next loan.
+
+### What is the $RUNEFI contract address and where do I buy it?
+`DsS9kavAZrHmsNNEJWSZ65kBBJSbrRXWZMjBVBAzpump`. Buy it with SOL in the app or [on Jupiter](https://jup.ag/swap/SOL-DsS9kavAZrHmsNNEJWSZ65kBBJSbrRXWZMjBVBAzpump). Check the full address: copies with the same name can exist. More in [$RUNEFI tiers](/guide/tiers#runefi-contract-address).
 
 ## Transparency
 
