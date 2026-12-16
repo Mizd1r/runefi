@@ -95,6 +95,7 @@ export default defineConfig({
           { text: 'Liquidation', link: '/guide/liquidation' },
           { text: '$RUNEFI tiers', link: '/guide/tiers' },
           { text: 'Credit history', link: '/guide/credit-history' },
+          { text: 'runeUSD', link: '/guide/runeusd' },
         ],
       },
       {
