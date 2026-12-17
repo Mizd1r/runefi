@@ -11,7 +11,7 @@ A rune pays you Bitcoin a little every day through Etchy rewards. **Reward Advan
 ## How to get one
 
 <ol class="rf-steps">
-<li><b>Open Borrow.</b> Go to <a href="https://app.runefi.xyz/borrow">app.runefi.xyz/borrow</a> and switch to <b>Reward Advance</b>.</li>
+<li><b>Open Borrow.</b> Go to <a href="https://app.runefi.xyz/borrow?mode=advance">app.runefi.xyz/advance</a>, it opens Borrow on <b>Reward Advance</b>.</li>
 <li><b>Pick a rune and amount.</b> Only runes with <b>Auto-repay</b> that pay Etchy rewards to every holder. The form shows how much you get now, for how many days of rewards and your tier.</li>
 <li><b>Read the risk and confirm.</b> Tick the box under <b>If rewards come in lower…</b> and press <b>Get my advance</b>. Your runes go to a fresh loan wallet, USDC goes to your wallet.</li>
 </ol>

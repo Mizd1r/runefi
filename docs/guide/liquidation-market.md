@@ -23,11 +23,11 @@ Live lots and every past sale: [app.runefi.xyz/liquidations](https://app.runefi.
 
 | | |
 |---|---|
-| Price | the Jupiter sale quote for the chunk **minus 5%** |
-| Never below | what the chunk must repay: the loan's debt and penalty for the last chunk, and never a price that would make the loan's LTV worse |
-| Paid in | the loan currency: **USDC** for USDC loans, **SOL** for SOL loans |
+| Price | The Jupiter sale quote for the chunk **minus 5%** |
+| Never below | What the chunk must repay: the loan's debt and penalty for the last chunk, and never a price that would make the loan's LTV worse |
+| Paid in | The loan currency: **USDC** for USDC loans, **SOL** for SOL loans |
 | Window | **3 minutes** from listing |
-| Market drops during the window | the lot is pulled and sold on the market right away |
+| Market drops during the window | The lot is pulled and sold on the market right away |
 
 The price is fixed when the lot is listed. The page shows the current market value next to it, so you see the discount live.
 
@@ -35,9 +35,9 @@ The price is fixed when the lot is listed. The page shows the current market val
 
 | | |
 |---|---|
-| During the window | wallets holding at least **$20 of $RUNEFI** at the current Jupiter price |
-| After the window | nobody: the chunk goes to the market |
-| Per lot | the whole lot, one buyer |
+| During the window | Wallets holding at least **$20 of $RUNEFI** at the current Jupiter price |
+| After the window | Nobody: the chunk goes to the market |
+| Per lot | The whole lot, one buyer |
 
 Contract address and where to buy $RUNEFI: [$RUNEFI tiers](/guide/tiers#runefi-contract-address).
 
