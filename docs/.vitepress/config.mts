@@ -101,6 +101,7 @@ export default defineConfig({
           { text: 'Memecoin Loans', link: '/guide/memecoins' },
           { text: 'Rune Listings', link: '/guide/rune-listings' },
           { text: 'BTC to holders', link: '/guide/btc-to-holders' },
+          { text: 'Rune Shorts', link: '/guide/shorts' },
         ],
       },
       {

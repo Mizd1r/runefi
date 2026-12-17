@@ -56,6 +56,14 @@ No. Collateral is sold only in parts, only as much as needed to cover the debt p
 ### Can I stop a liquidation?
 Yes. Repay part of the debt. Sales stop as soon as the loan is back under the threshold.
 
+## Shorts
+
+### Can I bet on a rune going down?
+Yes, with [Rune Shorts](/guide/shorts). Deposit USDC, Runefi borrows the rune from a lending pool and sells it; when you close, the runes are bought back and you keep the difference. Up to $30 per wallet, runes with $100K+ liquidity only.
+
+### Can I earn on runes I hold?
+Lend them to a pool on the Lend runes tab and earn interest from shorts, paid in the same rune. Lent runes don't earn Etchy rewards while lent.
+
 ## $RUNEFI
 
 ### Do I need $RUNEFI to borrow?
