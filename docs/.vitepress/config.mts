@@ -91,6 +91,7 @@ export default defineConfig({
         text: 'How it works',
         items: [
           { text: 'Self-repayment with Etchy rewards', link: '/guide/self-repayment' },
+          { text: 'Auto-Stack', link: '/guide/auto-stack' },
           { text: 'Collateral and LTV', link: '/guide/collateral-and-ltv' },
           { text: 'Liquidation', link: '/guide/liquidation' },
           { text: 'Liquidation Market', link: '/guide/liquidation-market' },

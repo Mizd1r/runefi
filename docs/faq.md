@@ -28,6 +28,9 @@ The loan closes, your collateral is returned, and the extra goes back to you.
 ### What happens to rewards that arrive after the loan is closed?
 They are forwarded to your wallet.
 
+### Can rewards keep working after the loan is repaid?
+Yes, with [Auto-Stack](/guide/auto-stack). Switch it on in the borrow form: when the debt reaches zero, your runes stay in the loan wallet and every new reward buys more of the same rune. Withdraw the bag any time.
+
 ## Collateral
 
 ### Why can I borrow only 20 to 25% against runes?
