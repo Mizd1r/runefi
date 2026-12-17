@@ -49,6 +49,8 @@ Open shorts, pools and rates: [app.runefi.xyz/shorts](https://app.runefi.xyz/sho
 | Protocol | 20% of the interest, kept as a reserve in the same rune |
 | Max utilization | **50%** of a pool can be lent out, the other half stays free for withdrawals |
 
+Lenders earn when traders open shorts: lender APR = borrow rate x utilization x 80%, so an empty pool earns 0% and a pool at 50% use earns up to **50% x 50% x 80% = 20% APR**.
+
 ## Liquidation
 
 A short is safe while the USDC it holds is at least **1.3x** the value of the runes it owes. At open it is 2x.
