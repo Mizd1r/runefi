@@ -125,9 +125,11 @@ export class RunefiClient {
     return this.req<UserTier>('GET', `/api/me/tier${refresh ? '?refresh=1' : ''}`);
   }
 
-  /** The wallet's runes and tokens: accepted or not, balance, value, borrow estimate. */
+  /** The wallet's runes and tokens: accepted or not, balance, value, borrow estimate.
+   *  When Solana RPC is busy the answer is still 200 with `partial`, `stale` or `pending` set: call again
+   *  (after `retryAfterSec` for `pending`) to get the full list. */
   myTokens() {
-    return this.req<{ wallet: string; tier: string; tokens: WalletToken[] }>('GET', '/api/me/tokens');
+    return this.req<{ wallet: string; tier: string; tokens: WalletToken[]; partial?: boolean; stale?: boolean; pending?: boolean; retryAfterSec?: number; message?: string }>('GET', '/api/me/tokens');
   }
 
   quote(body: QuoteRequest) {

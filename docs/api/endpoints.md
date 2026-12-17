@@ -86,6 +86,15 @@ Runes and tokens in the wallet.
   { "mint": "XYZ...ETCH", "accepted": false, "isEtchyRune": true, "balance": { "raw": "...", "ui": null } }
 ] }
 ```
+When Solana RPC is busy (many new wallets at once) the endpoint does not fail with 5xx. It answers 200 with one of these flags:
+
+| flag | meaning | what to do |
+|---|---|---|
+| `"partial": true` | only balances of accepted assets (read by token account address); the full list is still loading | show it, request again in ~5 s |
+| `"stale": true` | the last full list of this wallet (up to 10 minutes old) while a fresh one loads | show it, request again in ~5 s |
+| `"pending": true` | balances are not loaded yet, `tokens` may be empty; also has `retryAfterSec` and a human `message` | show "loading", request again after `retryAfterSec` |
+
+The app does this automatically and shows "Loading your wallet balances" instead of an error.
 
 ### `POST /api/loans/quote`
 Body:
