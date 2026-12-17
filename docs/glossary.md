@@ -18,3 +18,14 @@
 | **Tier** | Free, Holder or Pro, based on your $RUNEFI holdings. Sets rate, fee and limit. |
 | **Buyback and burn** | A share of protocol revenue buys $RUNEFI and burns it. |
 | **Runefi program** | The public on-chain registry of loans and their events. |
+| **Auto-Stack** | A loan setting: after the debt is repaid, each new Etchy reward buys more of the same rune. See [Auto-Stack](/guide/auto-stack). |
+| **Reward Advance** | The next 30 to 60 days of a rune's Etchy rewards paid upfront in USDC, repaid by those rewards. See [Reward Advance](/guide/reward-advance). |
+| **Memecoin loan** | A loan against a graduated pump.fun coin that passes the liquidity check, at 15% LTV. See [Memecoin Loans](/guide/memecoins). |
+| **runeUSD** | A dollar minted against Etchy runes in your own vault. See [runeUSD](/guide/runeusd). |
+| **PSM** | Peg stability module: the 1:1 swap between USDC and runeUSD, paid out from its USDC reserve. |
+| **Short** | A bet on a rune going down: runes are borrowed from a lending pool and sold, then bought back on close. See [Rune Shorts](/guide/shorts). |
+| **Lending pool** | The runes holders lend to shorts. Lenders earn interest in the same rune. |
+| **Utilization** | Runes lent out to shorts divided by all runes in the pool. Sets the borrow rate; at most 50%. |
+| **Liquidation Market** | Where liquidated collateral is first offered to $RUNEFI holders before it is sold on the market. See [Liquidation Market](/guide/liquidation-market). |
+| **Lot** | One chunk of liquidated collateral on the Liquidation Market, priced 5% below the market quote, holders only for 3 minutes. |
+| **Beta limit** | During the beta: up to $30 per loan and $30 of total debt per wallet, on any tier. |

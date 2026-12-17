@@ -91,18 +91,28 @@ export default defineConfig({
         text: 'How it works',
         items: [
           { text: 'Self-repayment with Etchy rewards', link: '/guide/self-repayment' },
-          { text: 'Auto-Stack', link: '/guide/auto-stack' },
-          { text: 'Reward Advance', link: '/guide/reward-advance' },
           { text: 'Collateral and LTV', link: '/guide/collateral-and-ltv' },
           { text: 'Liquidation', link: '/guide/liquidation' },
-          { text: 'Liquidation Market', link: '/guide/liquidation-market' },
-          { text: '$RUNEFI tiers', link: '/guide/tiers' },
           { text: 'Credit history', link: '/guide/credit-history' },
-          { text: 'runeUSD', link: '/guide/runeusd' },
+        ],
+      },
+      {
+        text: 'Products',
+        items: [
+          { text: 'Auto-Stack', link: '/guide/auto-stack' },
+          { text: 'Reward Advance', link: '/guide/reward-advance' },
           { text: 'Memecoin Loans', link: '/guide/memecoins' },
-          { text: 'Rune Listings', link: '/guide/rune-listings' },
-          { text: 'BTC to holders', link: '/guide/btc-to-holders' },
+          { text: 'runeUSD', link: '/guide/runeusd' },
           { text: 'Rune Shorts', link: '/guide/shorts' },
+          { text: 'Liquidation Market', link: '/guide/liquidation-market' },
+        ],
+      },
+      {
+        text: '$RUNEFI',
+        items: [
+          { text: '$RUNEFI tiers', link: '/guide/tiers' },
+          { text: 'BTC to holders', link: '/guide/btc-to-holders' },
+          { text: 'Rune Listings', link: '/guide/rune-listings' },
         ],
       },
       {

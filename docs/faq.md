@@ -11,6 +11,9 @@ Any Solana wallet: Phantom, Solflare, Backpack.
 ### Which currencies can I borrow?
 USDC or SOL. You choose when opening the loan; the loan is repaid in the same currency.
 
+### How much can I borrow right now?
+During the beta, up to $30 per loan and $30 of total debt per wallet, with up to 3 open loans. Tier limits apply after the beta. See [Limits](/guide/how-to-borrow#limits).
+
 ### Is there a minimum loan duration or an early repayment fee?
 No. Repay any part at any time.
 
@@ -66,6 +69,9 @@ Yes, with [Rune Shorts](/guide/shorts). Deposit USDC, Runefi borrows the rune fr
 
 ### Can I earn on runes I hold?
 Lend them to a pool on the Lend runes tab and earn interest from shorts, paid in the same rune. Lent runes don't earn Etchy rewards while lent.
+
+### When is a short liquidated?
+When the USDC it holds falls below 1.3x the value of the runes it owes (at open it is 2x). The check uses the 10-minute median price, so one pumped candle does not liquidate anyone. Runes are bought back in parts with a 3% penalty, and the rest of the USDC goes to your wallet. See [Rune Shorts](/guide/shorts#liquidation).
 
 ## $RUNEFI
 

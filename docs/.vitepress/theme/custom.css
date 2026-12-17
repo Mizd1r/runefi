@@ -87,6 +87,8 @@
 .vp-doc h3 { letter-spacing: -.01em; }
 .vp-doc a { text-decoration-color: rgba(236, 62, 14, .35); text-underline-offset: 3px; }
 .vp-doc table { display: table; width: 100%; }
+/* длинные ссылки в ячейках (github.com/.../tree/main/program) без точек переноса распирали страницу шире 390 */
+.vp-doc td a { overflow-wrap: anywhere; }
 /* таблицы «ключ | значение» пишутся с пустым заголовком (| | |): не показывать пустую строку шапки */
 .vp-doc table thead:not(:has(th:not(:empty))) { display: none; }
 .vp-doc th { background: var(--vp-c-bg-soft); }

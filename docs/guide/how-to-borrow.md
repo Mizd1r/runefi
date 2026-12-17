@@ -51,9 +51,10 @@ The quote refreshes while you type and stays valid for about two minutes. If the
 
 ## Limits
 
-- Up to 5 open loans per wallet.
+- **During the beta: up to $30 per loan and $30 of total debt per wallet**, all loans of the wallet together.
+- Up to 3 open loans per wallet.
 - Each asset has a minimum collateral value (for self-repaying runes $50, so the loan wallet stays well above the $20 Etchy reward threshold even after a price drop, and rewards arrive often) and a maximum loan size.
-- The maximum loan also depends on your [$RUNEFI tier](/guide/tiers).
-- If you start a loan and do not send the collateral within 30 minutes, it expires. Nothing is lost.
+- The maximum loan also depends on your [$RUNEFI tier](/guide/tiers); tier limits apply after the beta.
+- If you start a loan and do not send the collateral within 15 minutes, it expires. Nothing is lost.
 
 Next: [Repaying and getting runes back](/guide/repaying)

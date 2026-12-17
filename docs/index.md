@@ -45,6 +45,17 @@ Runefi gives you a second option: borrow against the runes instead.
   <a class="rf-card" href="/risks"><b>Risks in plain words</b><span>Read this before your first loan.</span></a>
 </div>
 
+## Products
+
+<div class="rf-cards">
+  <a class="rf-card" href="/guide/auto-stack"><b>Auto-Stack</b><span>After repayment, rewards keep buying more of the same rune.</span></a>
+  <a class="rf-card" href="/guide/reward-advance"><b>Reward Advance</b><span>Get 30 to 60 days of Etchy rewards upfront in USDC.</span></a>
+  <a class="rf-card" href="/guide/memecoins"><b>Memecoin Loans</b><span>Borrow against graduated pump.fun coins at 15% LTV.</span></a>
+  <a class="rf-card" href="/guide/runeusd"><b>runeUSD</b><span>A dollar minted against runes in your own vault.</span></a>
+  <a class="rf-card" href="/guide/shorts"><b>Rune Shorts</b><span>Short a rune with USDC, or lend runes and earn interest.</span></a>
+  <a class="rf-card" href="/guide/liquidation-market"><b>Liquidation Market</b><span>$RUNEFI holders buy liquidated runes first, 5% below market.</span></a>
+</div>
+
 ## Links
 
 | | |

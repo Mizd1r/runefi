@@ -11,6 +11,8 @@ Your tier is set by the dollar value of the $RUNEFI in the wallet you borrow wit
 | Opening fee | 1% | 0.5% | none |
 | Max per loan | $100 | $500 | $2,500 |
 
+**During the beta every wallet can borrow up to $30 in total**, on any tier. The max per loan in the table applies after the beta.
+
 The table shows the current values. The live table is always in the app, and the rate and fee of a loan are fixed into the loan when it opens.
 
 ## $RUNEFI contract address

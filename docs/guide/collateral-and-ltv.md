@@ -7,6 +7,7 @@
 | Etchy runes (To holders mode) | OPCAT and other listed runes | Yes, with Etchy rewards in WBTC |
 | $ETCHY | ETCHY | No, regular loan |
 | Top Solana tokens | SOL, JUP, BONK, WIF | No, regular loan |
+| Staked SOL | JitoSOL, mSOL | No, regular loan |
 
 Only assets on the whitelist are accepted. A rune is listed when it has enough real liquidity to be sold safely if needed. Runes in your wallet that are not listed show as **Not accepted yet**.
 
@@ -33,6 +34,8 @@ Every asset has three numbers:
 | SOL | 50% | 65% | 75% |
 | JUP | 40% | 55% | 65% |
 | BONK, WIF | 35% | 50% | 60% |
+| JitoSOL, mSOL | 45% | 60% | 70% |
+| [Memecoins](/guide/memecoins) | 15% | 22% | 30% |
 
 Parameters can change as markets change. The app always shows the live values for each asset before you confirm, and the rules of an open loan are shown on its page.
 

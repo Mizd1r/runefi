@@ -26,6 +26,21 @@ To receive Etchy rewards, collateral sits on regular wallets whose keys Runefi h
 ### Smart contract and infrastructure
 Runefi depends on Solana, Jupiter, Etchy and its own servers. An outage at any of them can delay rewards, repayments or the return of collateral. Delays do not change what you owe or what you own.
 
+### Reward Advance: rewards can come in lower
+The advance is sized on expected Etchy rewards. If rewards do not cover it by the end of the term plus 3 days, the rest becomes a regular loan with interest. [Reward Advance](/guide/reward-advance)
+
+### Memecoin Loans: fast prices
+Memecoins can lose most of their value in hours, so the LTV is 15% and liquidation starts at 30%. A pool that is deep today can be pulled tomorrow. [Memecoin Loans](/guide/memecoins)
+
+### runeUSD: USDC out depends on the reserve
+runeUSD always counts as $1 when you repay a vault, but swapping it back to USDC is paid from the PSM reserve and can be limited to what is in it. [runeUSD](/guide/runeusd)
+
+### Rune Shorts: losses when the rune goes up
+A short loses money when the rune rises, and a squeeze in a thin pool can liquidate it fast. Lent runes earn no Etchy rewards while lent, and a withdrawal can wait in a queue until shorts close. [Rune Shorts](/guide/shorts)
+
+### Liquidation Market: price after you buy
+A lot is priced below the market at the moment of listing. After you buy, the rune can keep falling, and the runes are yours with that risk. [Liquidation Market](/guide/liquidation-market)
+
 ### Your wallet is your responsibility
 Keep your seed phrase safe. Check what you sign. Runefi will never ask for your private key.
 
