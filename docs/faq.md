@@ -31,6 +31,9 @@ They are forwarded to your wallet.
 ### Can rewards keep working after the loan is repaid?
 Yes, with [Auto-Stack](/guide/auto-stack). Switch it on in the borrow form: when the debt reaches zero, your runes stay in the loan wallet and every new reward buys more of the same rune. Withdraw the bag any time.
 
+### Can I get my rewards upfront?
+Yes, with [Reward Advance](/guide/reward-advance). Runefi pays the next 30 days of your rune's Etchy rewards now in USDC (45 days for Holders, 60 for Pro), 0% for the term, 5% fee. Rewards repay it as they arrive; if they come in lower, the rest becomes a regular loan after the term.
+
 ## Collateral
 
 ### Why can I borrow only 20 to 25% against runes?
