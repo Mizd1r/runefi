@@ -1,6 +1,6 @@
 ---
 title: What is Runefi
-description: Runefi lends USDC or SOL against Etchy runes and top Solana tokens. Loans against runes repay themselves with Etchy rewards in Bitcoin.
+description: Runefi is a credit layer for Etchy runes and Solana assets. Borrow USDC or SOL against runes, JitoSOL, mSOL and pump.fun memecoins; rune loans repay themselves with Etchy rewards in Bitcoin.
 ---
 
 # What is Runefi

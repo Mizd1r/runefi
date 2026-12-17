@@ -4,7 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const SITE = 'https://docs.runefi.xyz';
-const DESCRIPTION = 'The loan that pays itself back in Bitcoin. Borrow USDC or SOL against Etchy runes; Etchy rewards repay the loan.';
+const DESCRIPTION = 'Runefi is a credit layer for Etchy runes and Solana assets. Borrow USDC or SOL against runes, JitoSOL, mSOL and pump.fun memecoins; rune loans repay themselves with Etchy rewards in Bitcoin.';
 
 // shiki "red" without its green accents: strings/keys (#9df39f) and inserted/css classes (#41a83e) in warm light peach
 const warmRed = JSON.parse(
@@ -60,10 +60,12 @@ export default defineConfig({
     ['meta', { name: 'theme-color', content: '#EC3E0E' }],
     ['meta', { property: 'og:type', content: 'website' }],
     ['meta', { property: 'og:site_name', content: 'Runefi Docs' }],
-    ['meta', { property: 'og:image', content: `${SITE}/og.png` }],
+    ['meta', { property: 'og:image', content: `${SITE}/og.png?v=5` }],
+    ['meta', { property: 'og:image:width', content: '1200' }],
+    ['meta', { property: 'og:image:height', content: '630' }],
     ['meta', { name: 'twitter:card', content: 'summary_large_image' }],
     ['meta', { name: 'twitter:site', content: '@getrunefi' }],
-    ['meta', { name: 'twitter:image', content: `${SITE}/og.png` }],
+    ['meta', { name: 'twitter:image', content: `${SITE}/og.png?v=5` }],
     // fonts self-hosted (same Inter Tight / JetBrains Mono latin variable files as Google Fonts) and preloaded:
     // no late font swap that shifted the page (CLS)
     ['link', { rel: 'preload', href: '/fonts/inter-tight-latin-var.woff2', as: 'font', type: 'font/woff2', crossorigin: '' }],
