@@ -31,7 +31,7 @@ Runefi gives you a second option: borrow against the runes instead.
 - **Fair prices.** Collateral is valued at the lowest of the spot price, the 1-hour average and the real price you would get selling the whole position. A thin pool or one big trade cannot inflate a loan.
 - **Gentle liquidation.** If it ever comes to that, collateral is sold in small parts with pauses in between, and whatever is left goes back to you.
 
-<img src="/img/how-it-works.webp?v=2" alt="How self-repayment works" width="1600" height="760" decoding="async">
+<img src="/img/how-it-works.webp?v=2" srcset="/img/how-it-works-800.webp 800w, /img/how-it-works.webp?v=2 1600w" sizes="(max-width: 767px) calc(100vw - 48px), 688px" alt="How self-repayment works" width="1600" height="760" decoding="async">
 
 ## Where to start
 
