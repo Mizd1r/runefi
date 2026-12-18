@@ -19,14 +19,14 @@ Runefi is a lending app on Solana. You lock **Etchy runes** or a **top Solana to
 
 ## Why it exists
 
-If you hold runes on [Etchy](https://etchy.fun), selling is the only way to get cash out of them. Selling means giving up the position and the hourly rewards Etchy pays to holders.
+If you hold runes on [Etchy](https://etchy.fun), selling is the only way to get cash out of them. Selling means giving up the position and the regular rewards Etchy pays to holders.
 
 Runefi gives you a second option: borrow against the runes instead.
 
 ## What makes it different
 
 - **One loan, one wallet.** Every loan gets its own fresh Solana wallet. Your collateral sits there and nowhere else, and you can see it on any explorer.
-- **Self-repaying loans.** Etchy pays rune holders in WBTC every hour. A loan wallet is a regular holder, so it gets paid too. Runefi swaps those rewards into the loan currency and pays down your debt automatically.
+- **Self-repaying loans.** Etchy pays rune holders in WBTC every one to three hours. A loan wallet is a regular holder, so it gets paid too. Runefi swaps those rewards into the loan currency and pays down your debt automatically.
 - **Public record.** Loans and every repayment are written to the [Runefi program](/guide/program) on Solana, so anyone can check how much has been repaid by rewards.
 - **Fair prices.** Collateral is valued at the lowest of the spot price, the 1-hour average and the real price you would get selling the whole position. A thin pool or one big trade cannot inflate a loan.
 - **Gentle liquidation.** If it ever comes to that, collateral is sold in small parts with pauses in between, and whatever is left goes back to you.

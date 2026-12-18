@@ -37,7 +37,7 @@
 Runefi is a lending app on Solana for holders of [Etchy](https://etchy.fun) runes and top Solana tokens.
 
 - 🔥 **Keep your runes.** Lock them as collateral and receive USDC or SOL from the Runefi pool. Get them back in full when the loan is repaid.
-- ₿ **Loans that repay themselves.** Etchy pays rune holders in WBTC every hour. A Runefi loan wallet is a regular holder, so it gets paid too, and every reward goes into your debt.
+- ₿ **Loans that repay themselves.** Etchy pays rune holders in WBTC every one to three hours. A Runefi loan wallet is a regular holder, so it gets paid too, and every reward goes into your debt.
 - 👛 **One loan, one wallet.** Each loan has its own fresh Solana wallet. Your collateral is always visible on-chain and never mixed with anyone else's.
 - 🧾 **Public registry.** Loans and repayments are recorded by the Runefi program on Solana, so "repaid by rewards" is a number anyone can verify.
 - ⚖️ **Fair prices, gentle liquidations.** Collateral is valued at the lowest of spot, 1-hour average and the real sale price of the whole position. Liquidations sell in small parts with pauses and return the rest.
