@@ -32,7 +32,7 @@ You need the fee amount of $RUNEFI in the wallet you apply with. Contract addres
 ## How to apply
 
 <ol class="rf-steps">
-<li><b>Open the Listings page.</b> Go to <a href="https://app.runefi.xyz/listing">app.runefi.xyz/listing</a> and connect your wallet.</li>
+<li><b>Open the Rune Listings page.</b> Go to <a href="https://app.runefi.xyz/listing">app.runefi.xyz/listing</a> and connect your wallet.</li>
 <li><b>Fill in the form.</b> Paste the Solana address of the rune, add your X or Telegram so we can reach you, and anything we should know (optional). Press <b>Submit application</b>.</li>
 <li><b>Pay and burn.</b> The application appears under <b>Your applications</b> as <b>Awaiting payment</b>. Press <b>Pay and burn</b> and sign the burn in your wallet. If there is not enough $RUNEFI in the wallet, the app tells you before anything is signed.</li>
 <li><b>Wait for review.</b> When the burn is confirmed, the status changes to <b>In review</b>. Review takes up to a few days.</li>

@@ -60,11 +60,13 @@ Runefi is a lending app on Solana for holders of [Etchy](https://etchy.fun) rune
 
 | Asset | Type | Max LTV | Warning | Liquidation | Self-repaying |
 |---|---|---|---|---|---|
-| ETCHY | Etchy rune | 25% | 32% | 40% | ✅ |
+| ETCHY | $ETCHY | 25% | 32% | 40% | |
 | OPCAT | Etchy rune | 20% | 28% | 35% | ✅ |
 | SOL | Top token | 50% | 65% | 75% | |
 | JUP | Top token | 40% | 55% | 65% | |
 | BONK, WIF | Top token | 35% | 50% | 60% | |
+| JitoSOL, mSOL | Staked SOL | 45% | 60% | 70% | |
+| Memecoins | pump.fun coin | 15% | 22% | 30% | |
 
 Live parameters are shown in the app for each asset. Details: [Collateral and LTV](https://docs.runefi.xyz/guide/collateral-and-ltv), [Liquidation](https://docs.runefi.xyz/guide/liquidation).
 

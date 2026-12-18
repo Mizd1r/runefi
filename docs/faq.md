@@ -46,7 +46,7 @@ Runes are volatile and their markets are often thin. A low LTV leaves a large bu
 Only listed runes with enough real liquidity can be used as collateral. More runes are added over time.
 
 ### How do I get a rune listed?
-Apply on the Listings page of the app. The fee is $250 in $RUNEFI, burned from your wallet, and the team reviews the rune within a few days. See [Rune Listings](/guide/rune-listings).
+Apply on the Rune Listings page of the app. The fee is $250 in $RUNEFI, burned from your wallet, and the team reviews the rune within a few days. See [Rune Listings](/guide/rune-listings).
 
 ### Can I borrow against a memecoin?
 Yes, against a pump.fun coin that graduated to a pool with at least $150,000 of liquidity, a 72-hour-old pool and a $1M market cap, with no freeze or mint authority. Paste its address on the Borrow page and the app checks it in seconds. These loans go up to 15% LTV with smaller limits. See [Memecoin Loans](/guide/memecoins).
