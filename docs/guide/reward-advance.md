@@ -1,5 +1,5 @@
 ---
-description: Reward Advance pays the next 30 to 60 days of your rune's Etchy rewards upfront in USDC. Rewards repay it as they arrive, at 0% for the term.
+description: Reward Advance pays the next 30 to 60 days of your rune's Etchy rewards upfront in USDC. Rewards repay it as they arrive, with 0% interest and a 5% fee.
 ---
 
 # Reward Advance

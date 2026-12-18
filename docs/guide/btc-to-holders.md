@@ -27,7 +27,7 @@ Contract address and where to buy: [$RUNEFI tiers](/guide/tiers#runefi-contract-
 
 ## How your share is counted
 
-Runefi checks every $RUNEFI balance **every 10 minutes** during the round. Your share is based on the average of all those checks, so a wallet that held the whole round gets its full weight, and a wallet that bought ten minutes before the payout gets only a small part of it.
+Runefi checks every $RUNEFI balance **every 30 minutes** during the round. Your share is based on the average of all those checks, so a wallet that held the whole round gets its full weight, and a wallet that bought ten minutes before the payout gets only a small part of it.
 
 Buying right before a payout and selling right after does not work. Holding does.
 
@@ -41,7 +41,7 @@ Buying right before a payout and selling right after does not work. Holding does
 
 Loan principal and the USDC that funds loans are never used for payouts. Only the protocol's share of what borrowers paid goes to holders.
 
-If a round collects less than $10, it is not paid out on its own: the amount waits and goes out with the next round.
+If a round collects less than $5, it is not paid out on its own: the amount waits and goes out with the next round.
 
 ## Small amounts and new wallets
 

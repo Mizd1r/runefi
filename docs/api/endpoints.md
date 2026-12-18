@@ -10,7 +10,7 @@ Base URL: `https://api.runefi.xyz`. Conventions (amounts, errors, transactions) 
 ```
 
 ### `GET /api/config`
-Global switches: pause state, currencies, tiers, token mode, loan limits.
+Global switches: pause state, currencies, tiers, token mode, loan limits, live features, Reward Advance terms.
 ```json
 {
   "paused": false, "pausedMessage": null,
@@ -18,7 +18,11 @@ Global switches: pause state, currencies, tiers, token mode, loan limits.
   "currencies": [ { "symbol": "USDC", "mint": "EPjF...", "decimals": 6 }, { "symbol": "SOL", "mint": "So111...", "decimals": 9 } ],
   "tiers": [ { "id": "free", "name": "Free", "minUsd": 0, "aprBps": 1500, "openFeeBps": 100, "maxLoanUsd": 100 } ],
   "token": { "mode": "token", "mint": "<RUNEFI mint>", "buyEnabled": true, "buybackBps": 2000 },
-  "loan": { "quoteTtlSec": 120, "depositTimeoutMin": 30, "maxActiveLoansPerUser": 5 }
+  "loan": { "quoteTtlSec": 120, "depositTimeoutMin": 15, "maxActiveLoansPerUser": 3, "maxLoanUsd": 30, "maxUserDebtUsd": 30 },
+  "features": { "memecoins": true, "runeUsd": true, "listing": true, "holderRewards": true, "autoStack": true,
+    "liqMarket": true, "shorts": true, "rewardAdvance": true, "credit": true },
+  "rewardAdvance": { "days": { "free": 30, "holder": 45, "pro": 60 }, "feeBps": 500, "graceDays": 3, "haircutBps": 8000 },
+  "devMode": false
 }
 ```
 When `paused` is true, show `pausedMessage` and do not offer new loans.
@@ -27,15 +31,17 @@ When `paused` is true, show `pausedMessage` and do not offer new loans.
 Accepted collateral.
 ```json
 { "assets": [ {
-  "mint": "GM8E...ETCH", "symbol": "ETCHY", "name": "ETCHY•FUN", "logo": "", "kind": "rune",
+  "mint": "BJL6...ETCH", "symbol": "OPCAT", "name": "OPCAT", "logo": "", "kind": "rune",
   "decimals": 6, "tokenProgram": "token2022", "autoRepay": true, "rewardMint": "3NZ9...",
-  "paused": false, "ltvBps": 2500, "warnBps": 3200, "liqBps": 4000, "minCollateralUsd": 25, "maxLoanUsd": 500,
+  "paused": false, "ltvBps": 2000, "warnBps": 2800, "liqBps": 3500, "minCollateralUsd": 50, "maxLoanUsd": 250,
   "aprByTier": { "free": 1500, "holder": 1200, "pro": 900 },
-  "expectedRewardsAprBps": 600,
-  "priceUsd": 0.00765
+  "expectedRewardsAprBps": 10605,
+  "rewardsBasis": { "kind": "actual", "windowHours": 48 },
+  "advanceEligible": true,
+  "priceUsd": 0.00076
 } ] }
 ```
-`kind`: `rune` (Etchy rune) or `top` (top Solana token). `autoRepay: true` means Etchy rewards repay the loan.
+`kind`: `rune` (Etchy rune), `top` (top Solana token) or `meme` (memecoin). `autoRepay: true` means Etchy rewards repay the loan. `rewardsBasis` says how `expectedRewardsAprBps` was measured (`null` when the asset has no reward estimate), `advanceEligible: true` means a Reward Advance can be taken against it.
 
 ### `GET /api/stats`
 ```json

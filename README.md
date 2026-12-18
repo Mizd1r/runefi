@@ -48,7 +48,7 @@ Runefi is a lending app on Solana for holders of [Etchy](https://etchy.fun) rune
 
 1. **Deposit runes.** The app creates a fresh loan wallet and you sign one transfer of your runes to it.
 2. **Get USDC or SOL.** The pool sends the loan to your wallet as soon as the collateral arrives.
-3. **Etchy pays WBTC.** For runes in the *To holders* mode, Etchy shares trading fees with every holder above $20, about once an hour. The loan wallet is one of them.
+3. **Etchy pays WBTC.** For runes in the *To holders* mode, Etchy shares trading fees with every holder above $20, every one to three hours. The loan wallet is one of them.
 4. **Swap and repay.** The rewards bot swaps WBTC into the loan currency through Jupiter and pays interest first, then principal.
 5. **Runes come back.** When the debt reaches zero (from rewards, your repayments, or both), all collateral returns to your wallet automatically.
 

@@ -38,4 +38,4 @@ The new tier applies **immediately** after the purchase, so you can buy and then
 
 A share of protocol revenue (interest, opening fees and liquidation penalties) is used to **buy $RUNEFI on the market and burn it**. The current share is 20%. Burns are public transactions.
 
-There is no staking and no fee sharing with holders: the benefit of holding is cheaper loans, and the buyback.
+There is no staking: holding $RUNEFI gives cheaper loans, a share of protocol revenue in Bitcoin ([BTC to holders](/guide/btc-to-holders)) and the buyback.

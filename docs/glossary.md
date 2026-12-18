@@ -17,6 +17,8 @@
 | **Pool** | The USDC and SOL that fund loans. |
 | **Tier** | Free, Holder or Pro, based on your $RUNEFI holdings. Sets rate, fee and limit. |
 | **Buyback and burn** | A share of protocol revenue buys $RUNEFI and burns it. |
+| **BTC to holders** | 30% of the interest and fees borrowers pay, swapped to Bitcoin (WBTC) and sent to $RUNEFI holders every 6 hours. See [BTC to holders](/guide/btc-to-holders). |
+| **Credit history** | Your record of loans repaid on time. Levels Bronze, Silver and Gold lower your rate by up to 3 points and raise your maximum loan by up to 50%. See [Credit history](/guide/credit-history). |
 | **Runefi program** | The public on-chain registry of loans and their events. |
 | **Auto-Stack** | A loan setting: after the debt is repaid, each new Etchy reward buys more of the same rune. See [Auto-Stack](/guide/auto-stack). |
 | **Reward Advance** | The next 30 to 60 days of a rune's Etchy rewards paid upfront in USDC, repaid by those rewards. See [Reward Advance](/guide/reward-advance). |

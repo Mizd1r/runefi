@@ -72,4 +72,4 @@ The runeUSD page shows live:
 - runes locked in vaults and their value against the debt;
 - the stability fee and the mint limit.
 
-Fees from runeUSD (mint fee, stability fee, PSM fee) buy back and burn $RUNEFI.
+Fees from runeUSD (mint fee, stability fee, PSM fee): 30% go to $RUNEFI holders in Bitcoin ([BTC to holders](/guide/btc-to-holders)), the rest buys back and burns $RUNEFI.
